@@ -229,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0048-rotate-image) |
 | [0096-unique-binary-search-trees](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
 | [0788-rotated-digits](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0836-rectangle-overlap) |
@@ -571,4 +572,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0005-longest-palindromic-substring) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
