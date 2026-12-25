@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [0788-rotated-digits](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0836-rectangle-overlap) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -447,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0572-subtree-of-another-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/1254-number-of-closed-islands) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/1992-find-all-groups-of-farmland) |
@@ -457,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0112-path-sum) |
 | [0207-course-schedule](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0207-course-schedule) |
 | [0301-remove-invalid-parentheses](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/1254-number-of-closed-islands) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/1992-find-all-groups-of-farmland) |
@@ -516,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0029-divide-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Aryanshrivastava7080/75DaysLeetCodeChallenge/tree/master/3644-maximum-k-to-sort-a-permutation) |
